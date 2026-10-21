@@ -6,6 +6,12 @@ I'm studying data science at Vanderbilt and intern at Agentis Longevity. I work 
 
 ## Selected projects
 
+### [CareLoop](https://github.com/iminstevenchen/careloop)
+
+I built the care-team app for an AI voice agent that calls patients in their language after hospital discharge and hands anything that needs a person to the care team: a review queue with each patient's own quote and transcript, patient pages with a 30-day call plan, and a call-outcomes view. Four of us built it at HackTN26 (Oracle × Hackathons International) on OCI Speech and Cohere Command A on OCI Generative AI. The demo uses synthetic patients only and isn't intended for clinical decisions.
+
+[Slides](https://lnkd.in/edHzPF7b) · [Live demo](https://147-224-146-119.sslip.io/dashboard/provider/) (hackathon VM, may be offline)
+
 ### [CRC-ORACLE](https://github.com/iminstevenchen/crc-oracle)
 
 I built the bilingual interface for a research demo that combines similar-patient cohort search with survival and postoperative outcome visualizations. I worked with clinical and data science teammates who developed the modeling methods. The demo uses 12,196 synthetic records for research exploration; it isn't intended for individual diagnosis or treatment decisions.
