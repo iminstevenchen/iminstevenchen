@@ -19,7 +19,7 @@ I'm studying data science at Vanderbilt and intern at Agentis Longevity. I work 
 <img src="https://cdn.simpleicons.org/googlegemini" alt="Gemini" title="Gemini" width="40" height="40"/>&nbsp;
 <img src="https://cdn.simpleicons.org/flask/000000/white" alt="Flask" title="Flask" width="40" height="40"/>&nbsp;
 <img src="https://cdn.simpleicons.org/supabase" alt="Supabase" title="Supabase" width="40" height="40"/>&nbsp;
-<img src="https://cdn.simpleicons.org/oracle" alt="Oracle Cloud" title="Oracle Cloud" width="40" height="40"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" alt="Oracle Cloud" title="Oracle Cloud" width="40" height="40"/>&nbsp;
 <img src="https://cdn.simpleicons.org/line" alt="LINE API" title="LINE API" width="40" height="40"/>&nbsp;
 <img src="https://cdn.simpleicons.org/threedotjs/000000/white" alt="Three.js" title="Three.js" width="40" height="40"/>&nbsp;
 <img src="https://cdn.simpleicons.org/vercel/000000/white" alt="Vercel" title="Vercel" width="40" height="40"/>&nbsp;
