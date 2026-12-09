@@ -4,6 +4,29 @@ I'm studying data science at Vanderbilt and intern at Agentis Longevity. I work 
 
 [LinkedIn](https://www.linkedin.com/in/i-min-chen/) · [Email](mailto:i-min.chen@vanderbilt.edu)
 
+## Languages and tools
+
+<p align="left">
+<img src="https://cdn.simpleicons.org/python" alt="Python" title="Python" width="40" height="40"/>&nbsp;
+<img src="https://cdn.simpleicons.org/r" alt="R" title="R" width="40" height="40"/>&nbsp;
+<img src="https://cdn.simpleicons.org/javascript" alt="JavaScript" title="JavaScript" width="40" height="40"/>&nbsp;
+<img src="https://cdn.simpleicons.org/swift" alt="SwiftUI" title="SwiftUI" width="40" height="40"/>&nbsp;
+<img src="https://cdn.simpleicons.org/html5" alt="HTML5" title="HTML5" width="40" height="40"/>&nbsp;
+<img src="https://cdn.simpleicons.org/jupyter" alt="Jupyter" title="Jupyter" width="40" height="40"/>&nbsp;
+<img src="https://cdn.simpleicons.org/databricks" alt="Databricks" title="Databricks" width="40" height="40"/>&nbsp;
+<img src="https://cdn.simpleicons.org/scikitlearn" alt="scikit-learn" title="scikit-learn" width="40" height="40"/>&nbsp;
+<img src="https://cdn.simpleicons.org/langchain/1C3C3C/white" alt="LangChain" title="LangChain" width="40" height="40"/>&nbsp;
+<img src="https://cdn.simpleicons.org/googlegemini" alt="Gemini" title="Gemini" width="40" height="40"/>&nbsp;
+<img src="https://cdn.simpleicons.org/flask/000000/white" alt="Flask" title="Flask" width="40" height="40"/>&nbsp;
+<img src="https://cdn.simpleicons.org/supabase" alt="Supabase" title="Supabase" width="40" height="40"/>&nbsp;
+<img src="https://cdn.simpleicons.org/oracle" alt="Oracle Cloud" title="Oracle Cloud" width="40" height="40"/>&nbsp;
+<img src="https://cdn.simpleicons.org/line" alt="LINE API" title="LINE API" width="40" height="40"/>&nbsp;
+<img src="https://cdn.simpleicons.org/threedotjs/000000/white" alt="Three.js" title="Three.js" width="40" height="40"/>&nbsp;
+<img src="https://cdn.simpleicons.org/vercel/000000/white" alt="Vercel" title="Vercel" width="40" height="40"/>&nbsp;
+<img src="https://cdn.simpleicons.org/git" alt="Git" title="Git" width="40" height="40"/>&nbsp;
+<img src="https://cdn.simpleicons.org/github/181717/white" alt="GitHub" title="GitHub" width="40" height="40"/>
+</p>
+
 ## Selected projects
 
 ### [CareLoop](https://github.com/iminstevenchen/careloop)
