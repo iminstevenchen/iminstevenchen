@@ -2,6 +2,8 @@
 
 I'm studying data science at Vanderbilt and intern at Agentis Longevity. I work on machine-learning approaches and patient data systems, alongside research in fNIRS and audiology LLMs.
 
+**Specialized in:** AI engineering · App building · Machine learning
+
 [LinkedIn](https://www.linkedin.com/in/i-min-chen/) · [Email](mailto:i-min.chen@vanderbilt.edu)
 
 ## Languages and tools
@@ -12,6 +14,11 @@ I'm studying data science at Vanderbilt and intern at Agentis Longevity. I work 
 <img src="https://cdn.simpleicons.org/javascript" alt="JavaScript" title="JavaScript" width="40" height="40"/>&nbsp;
 <img src="https://cdn.simpleicons.org/swift" alt="SwiftUI" title="SwiftUI" width="40" height="40"/>&nbsp;
 <img src="https://cdn.simpleicons.org/html5" alt="HTML5" title="HTML5" width="40" height="40"/>&nbsp;
+<img src="https://cdn.simpleicons.org/mysql" alt="MySQL" title="MySQL" width="40" height="40"/>&nbsp;
+<img src="https://cdn.simpleicons.org/mongodb" alt="MongoDB" title="MongoDB" width="40" height="40"/>&nbsp;
+<img src="https://cdn.simpleicons.org/redis" alt="Redis" title="Redis" width="40" height="40"/>&nbsp;
+<img src="https://cdn.simpleicons.org/apachecassandra" alt="Cassandra" title="Cassandra" width="40" height="40"/>&nbsp;
+<img src="https://cdn.simpleicons.org/neo4j" alt="Neo4j" title="Neo4j" width="40" height="40"/>&nbsp;
 <img src="https://cdn.simpleicons.org/jupyter" alt="Jupyter" title="Jupyter" width="40" height="40"/>&nbsp;
 <img src="https://cdn.simpleicons.org/databricks" alt="Databricks" title="Databricks" width="40" height="40"/>&nbsp;
 <img src="https://cdn.simpleicons.org/scikitlearn" alt="scikit-learn" title="scikit-learn" width="40" height="40"/>&nbsp;
@@ -20,6 +27,7 @@ I'm studying data science at Vanderbilt and intern at Agentis Longevity. I work 
 <img src="https://cdn.simpleicons.org/flask/000000/white" alt="Flask" title="Flask" width="40" height="40"/>&nbsp;
 <img src="https://cdn.simpleicons.org/supabase" alt="Supabase" title="Supabase" width="40" height="40"/>&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" alt="Oracle Cloud" title="Oracle Cloud" width="40" height="40"/>&nbsp;
+<img src="https://cdn.simpleicons.org/docker" alt="Docker" title="Docker" width="40" height="40"/>&nbsp;
 <img src="https://cdn.simpleicons.org/line" alt="LINE API" title="LINE API" width="40" height="40"/>&nbsp;
 <img src="https://cdn.simpleicons.org/threedotjs/000000/white" alt="Three.js" title="Three.js" width="40" height="40"/>&nbsp;
 <img src="https://cdn.simpleicons.org/vercel/000000/white" alt="Vercel" title="Vercel" width="40" height="40"/>&nbsp;
