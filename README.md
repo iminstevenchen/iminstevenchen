@@ -49,6 +49,12 @@ I built the bilingual interface for a research demo that combines similar-patien
 
 [Live demo](https://crc-oracle.vercel.app)
 
+### [One-shot on-policy distillation](https://github.com/cvnnix/genai-one-shot-on-policy-distillation)
+
+With Connie Kang, I presented *Rethinking On-Policy Distillation of LLMs II: One Training Example* (arXiv:2609.04172) for Vanderbilt's DS 6340 Generative AI course. I checked every number against the paper, mapped the method onto RLHF and the course's transformer material, and redesigned the demo site: a step-by-step animation of one training step, a predict-then-run playground with a step scrubber, and a course-link quiz. Connie built the simulation engine; the toy model illustrates the paper's ideas and doesn't reproduce its experiments.
+
+[Live demo](https://cvnnix.github.io/genai-one-shot-on-policy-distillation/) · [Repository](https://github.com/cvnnix/genai-one-shot-on-policy-distillation)
+
 ### [Cz landmark estimation for fNIRS](https://github.com/hpphearscode/fNIRS-emotion-VandyBH26/pull/14)
 
 I designed a C7-referenced protocol for new participants and outlined a residual-correction approach for existing data using head-shape and cap-fit features. Only four participants had confirmed Cz markers, so the work remains a descriptive pilot; we did not claim a fitted model.
