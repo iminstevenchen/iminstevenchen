@@ -30,12 +30,23 @@ I'm studying data science at Vanderbilt and intern at Agentis Longevity. I work 
 <img src="https://cdn.simpleicons.org/docker" alt="Docker" title="Docker" width="40" height="40"/>&nbsp;
 <img src="https://cdn.simpleicons.org/line" alt="LINE API" title="LINE API" width="40" height="40"/>&nbsp;
 <img src="https://cdn.simpleicons.org/threedotjs/000000/white" alt="Three.js" title="Three.js" width="40" height="40"/>&nbsp;
+<img src="https://cdn.simpleicons.org/blender" alt="Blender" title="Blender" width="40" height="40"/>&nbsp;
 <img src="https://cdn.simpleicons.org/vercel/000000/white" alt="Vercel" title="Vercel" width="40" height="40"/>&nbsp;
 <img src="https://cdn.simpleicons.org/git" alt="Git" title="Git" width="40" height="40"/>&nbsp;
 <img src="https://cdn.simpleicons.org/github/181717/white" alt="GitHub" title="GitHub" width="40" height="40"/>
 </p>
 
 ## Selected projects
+
+### [Brain lab](https://brain-lab-rust.vercel.app)
+
+[![A color-coded 3D brain turning and pulling apart](assets/brain-lab.gif)](https://brain-lab-rust.vercel.app)
+
+I turned an MRI scan into an interactive 3D brain with 21 named areas, then added quizzes that chart your strengths across nine skills. The scan's slices were about 6 mm apart, so the pipeline aligns and fuses three scan directions, labels the regions with a brain atlas, and builds the parts in Blender. The site scores answers with a probit model and shows a range, not just a number. I directed the design and tested it as a player; Claude wrote much of the code. It's for learning, not diagnosis, and the code is in a private repository.
+
+**Skills:** medical image processing in Python (SimpleITK, PyTorch, ANTs) · 3D modeling with Blender · Three.js · psychometric scoring · UX design · Vercel
+
+[Live demo](https://brain-lab-rust.vercel.app)
 
 ### [CareLoop](https://github.com/iminstevenchen/careloop)
 
